@@ -2,7 +2,9 @@
 
 Can a team update one part of a dashboard while people keep working in the other two? This small Angular 22 app lets you try it with three independently built micro-frontends and a Webpack Module Federation host.
 
-![Dispatch v2 shows three urgent orders while Intake keeps eight requests and Reports stays on the monthly view.](demo.png)
+[Open the live demo](https://omarturky.github.io/angular-release-lab/) · [Inspect the host](src/host.ts) · [Read the browser tests](test/browser.test.cjs)
+
+[![Dispatch v2 shows three urgent orders while Intake keeps eight requests and Reports stays on the monthly view.](demo.png)](https://omarturky.github.io/angular-release-lab/)
 
 ## Try the switch
 
